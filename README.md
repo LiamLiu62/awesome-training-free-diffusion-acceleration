@@ -6,7 +6,6 @@ Companion repository for ***Training-Free Inference Acceleration for Diffusion M
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
 </div>
 
@@ -731,19 +730,3 @@ A continuously updated collection of training-free inference acceleration papers
 - **FlexCache: Flexible Approximate Cache System for Video Diffusion** (2024) [![arXiv](https://img.shields.io/badge/arXiv-2501.04012-b31b1b.svg)](https://arxiv.org/abs/2501.04012)
 - **SwiftDiffusion: Efficient Diffusion Model Serving with Add-on Modules** (2024) [![arXiv](https://img.shields.io/badge/arXiv-2407.02031-b31b1b.svg)](https://arxiv.org/abs/2407.02031)
 - **Approximate Caching for Efficiently Serving Diffusion Models** (2023) [![arXiv](https://img.shields.io/badge/arXiv-2312.04429-b31b1b.svg)](https://arxiv.org/abs/2312.04429)
-
-## Contributing
-
-Contributions are welcome! To suggest a missing paper or add an official GitHub code link, please open a pull request or issue against `README.md`.
-
-## Citation
-
-If you find this repository helpful, please consider citing our survey:
-
-```bibtex
-@article{liu2026trainingfree,
-  title={Training-Free Inference Acceleration for Diffusion Models: Methods, Trade-Offs, and Beyond},
-  author={Liu, Liang},
-  year={2026}
-}
-```
