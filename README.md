@@ -6,7 +6,7 @@ Companion repository for ***Training-Free Inference Acceleration for Diffusion M
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
 </div>
 
@@ -734,13 +734,7 @@ A continuously updated collection of training-free inference acceleration papers
 
 ## Contributing
 
-Contributions are welcome! To add a new paper or update a GitHub code link, please edit [`data/papers.json`](data/papers.json) and run:
-
-```bash
-python3 scripts/generate_readme.py
-```
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and formatting details.
+Contributions are welcome! To suggest a missing paper or add an official GitHub code link, please open a pull request or issue against `README.md`.
 
 ## Citation
 
