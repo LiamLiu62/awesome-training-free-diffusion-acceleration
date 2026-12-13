@@ -6,7 +6,7 @@ Thank you for helping keep this repository accurate and up to date!
 
 We strictly curate **training-free** inference acceleration methods for continuous diffusion and flow-matching models:
 - Backbone parameters remain frozen with **zero backpropagation**.
-- Forward-only calibration or offline profiling (e.g., activation outlier profiling, Hessian/SVD projections, forward-only schedule search) is included.
+- Forward-only calibration or offline profiling (marked with `*`) is included.
 - Methods that retrain/distill the backbone, perform gradient-based PTQ weight reconstruction, or train auxiliary modules via backpropagation are excluded.
 
 ## How to Add or Update a Paper
@@ -25,8 +25,8 @@ We strictly curate **training-free** inference acceleration methods for continuo
    - `Kernel and Operator Optimization`
    - `Distributed Inference`
    - `Memory and Serving Optimization`
-2. Provide `"key"`, `"category"`, `"short_name"` (optional), `"title"`, `"year"`, `"date"` (`YYYY-MM-DD` for sorting), `"arxiv_id"` / `"paper_url"`, optional `"website_url"` and `"code_url"`, and `"bibtex"`.
-3. Regenerate `README.md` and `bibtex/<key>.bib`:
+2. Provide `"key"`, `"category"`, `"short_name"` (optional), `"title"`, `"year"`, `"date"` (`YYYY-MM-DD` for sorting), `"calibration"` (`"Zero-Calib"` or `"Forward-Only Calib"`), `"arxiv_id"` / `"paper_url"`, and optional `"code_url"`.
+3. Regenerate `README.md`:
    ```bash
    python3 scripts/generate_readme.py
    ```
