@@ -2,7 +2,7 @@
 
 # Awesome Training-Free Diffusion Acceleration
 
-Companion repository for ***Training-Free Inference Acceleration for Diffusion Models: Methods, Trade-Offs, and Beyond***.
+Official repository for ***Training-Free Inference Acceleration for Diffusion Models: Methods, Trade-Offs, and Beyond***.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
