@@ -13,21 +13,18 @@ A continuously updated collection of training-free inference acceleration papers
 
 > `*` denotes methods requiring forward-only calibration or offline profiling prior to deployment; `†` denotes external policy tuning with a frozen denoiser backbone.
 
+## Taxonomy
+
+<p align="center">
+  <img src="taxonomy.png" width="85%" alt="Taxonomy of Training-Free Diffusion Acceleration">
+</p>
+
 ## Contents
 
-- [Diffusion Solvers](#diffusion-solvers)
-- [Timestep Scheduling](#timestep-scheduling)
-- [Parallel-in-Time Sampling](#parallel-in-time-sampling)
-- [Feature Caching](#feature-caching)
-- [Token Reduction](#token-reduction)
-- [Sparse Attention](#sparse-attention)
-- [Guidance Acceleration](#guidance-acceleration)
-- [Model Cascading](#model-cascading)
-- [Quantization](#quantization)
-- [Pruning](#pruning)
-- [Kernel and Operator Optimization](#kernel-and-operator-optimization)
-- [Distributed Inference](#distributed-inference)
-- [Memory and Serving Optimization](#memory-and-serving-optimization)
+- **Sampling Trajectory Optimization:** [Diffusion Solvers](#diffusion-solvers) · [Timestep Scheduling](#timestep-scheduling) · [Parallel-in-Time Sampling](#parallel-in-time-sampling)
+- **Redundant Computation Reduction:** [Feature Caching](#feature-caching) · [Token Reduction](#token-reduction) · [Sparse Attention](#sparse-attention) · [Guidance Acceleration](#guidance-acceleration) · [Model Cascading](#model-cascading)
+- **Post-Training Model Compression:** [Quantization](#quantization) · [Pruning](#pruning)
+- **System-Level Runtime Acceleration:** [Kernel and Operator Optimization](#kernel-and-operator-optimization) · [Distributed Inference](#distributed-inference) · [Memory and Serving Optimization](#memory-and-serving-optimization)
 
 ## Diffusion Solvers
 
