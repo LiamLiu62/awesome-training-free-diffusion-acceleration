@@ -9,7 +9,7 @@ Companion repository for ***Training-Free Inference Acceleration for Diffusion M
 
 </div>
 
-A continuously updated collection of backbone-training-free inference acceleration papers for diffusion and flow-matching models.
+A continuously updated collection of training-free inference acceleration papers for diffusion and flow-matching models.
 
 > `*` denotes methods requiring forward-only calibration or offline profiling prior to deployment; `†` denotes external policy tuning with a frozen denoiser backbone.
 
